@@ -4,7 +4,7 @@ from datetime import datetime
 from collections import Counter
 import cv2
 import pandas as pd
-import pygame
+#import pygame
 import streamlit as st
 from deepface import DeepFace
 
