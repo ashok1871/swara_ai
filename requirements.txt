@@ -1,1 +1,7 @@
 opencv-python-headless
+streamlit
+numpy
+pandas
+opencv-python-headless
+Pillow
+pygame
